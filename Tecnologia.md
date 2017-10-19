@@ -1,0 +1,5 @@
+Dentre as tecnologias utilizadas pelo portal, destaca-se as seguintes soluções:
+Carto, anteriormente conhecido como CartoDB, é uma plataforma que fornece serviço de mapeamento temático on-line onde é possível armazenar os dados geográficos e gerar diversas formas de visualizações interativas com os dados. O portal RESOLUTION utiliza-se deste serviço, armazenando os dados geográficos.
+Leaflet.js é uma biblioteca contendo algoritmos que permitem realizar configurações nas formas de visualizações e de interatividade. No portal RESOLUTION, esta biblioteca é fundamental para a codificação dos dados.
+OpenStreetMap e Google Maps foram utilizados no portal para fornecer informações básicas de mapeamento topográfico e imagens de satélite. A primeira plataforma de serviço, permite a utilização gratuita dos dados, já a segunda plataforma, permite o acesso aos seus dados de forma mais restrita, porém o portal faz o uso de forma adequada às políticas de acesso.
+As linguagens utilizadas para a codificação do sistema são JavaScript e SQL, sendo padrões de linguagens bastante disseminadas e conhecidas na comunidade de desenvolvimento de sistemas.
